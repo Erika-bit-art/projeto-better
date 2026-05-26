@@ -1,0 +1,25 @@
+.jumbotron{
+    padding: 2rem 1rem;
+    margin-bottom: 2rem;
+    background-color: #e9ecef;
+    border-radius: 0.3rem;
+    background-image: url(img/fotohome.jpg);
+    background-size: cover;
+    background-position: center;
+    color:white;
+}
+
+.plano-card:hover{
+    border-color: #007bff !important;
+    transition: all 0.3s ease;
+    
+}
+
+.plano-card:hover .header-plano{
+    background-color:#007bff !important; ;
+    color:#ffffff !important;
+}
+
+.plano-card:hover .header-plano h3{
+    color:#ffffff !important;
+}
